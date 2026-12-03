@@ -2989,6 +2989,24 @@
         "canBeFree": true,
         "uniEquipId": null,
         "recruitType": "FREE"
+      },
+      "char_4152_morphs": {
+        "charId": "char_4152_morphs",
+        "canBeFree": true,
+        "uniEquipId": "uniequip_002_morphs",
+        "recruitType": "FREE"
+      },
+      "char_4240_roland": {
+        "charId": "char_4240_roland",
+        "canBeFree": true,
+        "uniEquipId": null,
+        "recruitType": "FREE"
+      },
+      "char_4241_renatu": {
+        "charId": "char_4241_renatu",
+        "canBeFree": true,
+        "uniEquipId": "uniequip_002_renatu",
+        "recruitType": "FREE"
       }
     }
   },
@@ -343963,7 +343981,7 @@
           "displayUnlockMonth": 1,
           "acquireTitle": "可获取主题场景",
           "purchaseTitle": "主题场景",
-          "displayName": "主题场景",
+          "displayName": "“负形”",
           "displayDiscription": "祂奔于死的荒原上，照见万灵原本的模样。从此，大地是祂的皮，河流是祂的血管，一切向上生长的是祂的骨。",
           "bpLevelId": "bp_level_140",
           "detailAnnounceTime": "2027/1/1 4:00:00"
@@ -393803,6 +393821,21 @@
           "sortId": 999,
           "canSacrifice": false,
           "unlockCondDesc": null
+        },
+        "char_4152_morphs": {
+          "id": "char_4152_morphs",
+          "name": "莫菲丝",
+          "description": "攻击造成<@ba.kw>法术伤害</>，可以通过击倒敌人生成<@ba.kw>召唤物</>，可攻击到自身<@ba.kw>召唤物</>阻挡的敌人",
+          "usage": null,
+          "obtainApproach": null,
+          "iconId": "char_4152_morphs",
+          "itemIconGroupId": null,
+          "type": "CHARACTER",
+          "subType": "NONE",
+          "rarity": "SUPER_RARE",
+          "sortId": 999,
+          "canSacrifice": false,
+          "unlockCondDesc": null
         }
       },
       "bandRef": {
@@ -394629,7 +394662,7 @@
           },
           "rogue_2_diceEve_18": {
             "dicePointMax": 12,
-            "diceResultClass": "BEST",
+            "diceResultClass": "GREAT",
             "diceGroupId": "rogue_2_dicegroup_8",
             "diceEventId": "rogue_2_diceEve_18",
             "resultDesc": "虔诚让命运愿意多给一份馈赠",
@@ -394941,7 +394974,7 @@
           },
           "rogue_2_diceEve_44": {
             "dicePointMax": 12,
-            "diceResultClass": "GREAT",
+            "diceResultClass": "BEST",
             "diceGroupId": "rogue_2_dicegroup_21",
             "diceEventId": "rogue_2_diceEve_44",
             "resultDesc": "获得了<@ro2.virtue>启示<{0}></>",
@@ -394965,7 +394998,7 @@
           },
           "rogue_2_diceEve_46": {
             "dicePointMax": 12,
-            "diceResultClass": "BEST",
+            "diceResultClass": "GREAT",
             "diceGroupId": "rogue_2_dicegroup_22",
             "diceEventId": "rogue_2_diceEve_46",
             "resultDesc": "获得了<@ro2.virtue>启示<{0}></>",
